@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "132300209081",
+    "project_id": "baap-crm",
+    "storage_bucket": "baap-crm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132300209081:android:2972c3a16654431aeb9468",
+        "android_client_info": {
+          "package_name": "com.example.baap_crm_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa5UrWB87yRUXzn5s3jsR2s5j9ONMeB2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
